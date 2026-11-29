@@ -1,6 +1,23 @@
-# FlyRank ML Internship — Starter Repo
+# FlyRank ML Internship — Completed Assignments & Capstone (Trend-Direction Prediction, Random Forest AUC 0.747)
 
-**Applied Search Intelligence: Google Search Ranking & Discoverability**
+My completed work for the **FlyRank ML Internship** (ML track and AI Fluency track, both finished, capstones approved — certificates in [`certificates/`](certificates/)). The internship works on applied search intelligence: Google Search ranking and discoverability, on an anonymised slice of real FlyRank search data.
+
+**Capstone result:** a trend-direction prediction model (will a page's search trend move down?) — Random Forest scored **AUC 0.747** and **Precision@50 0.68** on a client-holdout split, against **0.627 AUC / 0.24 Precision@50** for the hand-rule baseline. The trend columns in the data are leakage and were excluded from the features; validation is whole-client holdout so the model cannot memorise a site. Full numbers: [`outputs/model_report.md`](outputs/model_report.md) and [`work/capstone_report.md`](work/capstone_report.md).
+
+## What's mine in here
+
+- `work/notebooks/` — my assignment notebooks **w01–w07** (research question, ML task framing, data contract, leakage check, baseline, signal audit, model, validation audit, action playbook) plus the **capstone** notebook.
+- `work/capstone_report.md` — the capstone write-up.
+- `outputs/` — model report and run outputs.
+- `certificates/` — ML track and AI Fluency completion certificates + internship confirmation letter.
+- `fluency/` — the AI Fluency track work.
+- `docs/paper/` — the research paper built from the capstone, with charts.
+
+The original starter-repo README follows below.
+
+---
+
+## The starter repo (original FlyRank template README)
 
 This is the starting point for the FlyRank ML Internship. You **clone it into your own public
 repo** (one click — *Use this template*), build everything there, and submit that repo URL on
